@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding : 0;
+    box-sizing: border-box;
+}
+
+.tab-heading{
+    background-color: black;
+    color:white;
+    padding:0;
+    list-style: none;
+    display : flex;
+    margin: 0;
+}
+
+
+
+.tab-heading li{
+    text-align: center;
+    text-transform: uppercase;
+    padding: 10px;
+    flex-grow: 1;
+    cursor: pointer;
+}
+
+.tab-heading li.active{
+    background-color: orange;
+}
+
+.tab-content{
+    border : 2px solid black;
+    padding: 10px;
+    margin: 0;
+}
+
+.tab-content .card-body{
+    display : none;
+}
+
+.tab-content .card-body.active{
+    display: block;
+}
